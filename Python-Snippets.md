@@ -23,3 +23,11 @@ for root, dirs, files in os.walk(d1):
         for n in files:
             print os.path.join(root, n)
 ```
+
+find all pdf files:
+```python
+    for root, dirs, files in os.walk(d1):
+        for f in files:
+            if f.endswith(".pdf"):
+                 print(os.path.join(root, f))
+```
